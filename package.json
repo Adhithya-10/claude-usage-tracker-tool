@@ -1,0 +1,37 @@
+{
+  "name": "claude-usage",
+  "version": "1.0.0",
+  "description": "CLI and local web dashboard to inspect Claude Code token usage and estimated API cost on your device",
+  "type": "module",
+  "bin": {
+    "claude-usage": "./dist/src/cli.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "dev": "node --experimental-strip-types src/cli.ts",
+    "start": "node dist/src/cli.js",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "usage",
+    "tokens",
+    "cost",
+    "cli",
+    "dashboard"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
